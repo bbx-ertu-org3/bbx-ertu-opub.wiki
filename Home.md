@@ -1,1 +1,1 @@
-bbx-ertu wiki71 page body
+bbx-ertu wiki72 test body (B write)
